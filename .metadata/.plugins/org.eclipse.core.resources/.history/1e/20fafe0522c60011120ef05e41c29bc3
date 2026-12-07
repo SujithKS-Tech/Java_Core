@@ -1,0 +1,9 @@
+package run_time;
+
+public class mango extends fruit {
+	
+	void taste() {
+		System.out.println("tastes sweet");
+	}
+
+}

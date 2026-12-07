@@ -1,0 +1,30 @@
+package iterator;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+public class iterator_eg_List {
+public static void main(String[] args) {
+		
+		List<Integer> list = new ArrayList<Integer>();
+		
+		list.add(10);
+		list.add(20);
+		list.add(30);
+		list.add(40);
+		list.add(50);
+		
+		System.out.println(list);
+		
+		Iterator<Integer> itr = list.iterator();
+		
+		while(itr.hasNext()) {
+			int element = itr.next();
+			if(element == 20 || element == 40) {
+				itr.remove();//presence of this it show because [10, 20, 30, 40, 50] [10, 30, 50] 
+				//because we use while to avoid this exception
+				//[10, 20, 30, 40, 50] Exception in thread "main" java.util.ConcurrentModificationException because for remove
+		}
+	}
+		System.out.println(list);
+	}
+}

@@ -1,0 +1,16 @@
+package hierarchical;
+
+public class Animal {
+	String type;
+	String name;
+	void eat() {
+		System.out.println("Animal is eating");
+	}
+	void sleep() {
+		System.out.println("Animal is sleeping");
+	}
+void details() {
+	System.out.println("Animal type: " + type);
+	
+}
+}

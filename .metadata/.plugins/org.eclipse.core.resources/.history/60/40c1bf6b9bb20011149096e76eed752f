@@ -1,0 +1,11 @@
+package hierarchical;
+
+public class Tiger extends Animal{
+	void roar() {
+		System.out.println("tiger is roaring");
+	}
+	void hunt() {
+		System.out.println("tiger is hunting");
+	}
+
+}

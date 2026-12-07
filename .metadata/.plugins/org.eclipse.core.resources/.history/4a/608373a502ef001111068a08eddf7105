@@ -1,0 +1,18 @@
+package iterator;
+
+public class Car {
+String brand;
+double price;
+String colour;
+public Car(String brand, double price, String colour) {
+	super();
+	this.brand = brand;
+	this.price = price;
+	this.colour = colour;
+}
+@Override
+public String toString() {
+	return brand+" "+price+" "+colour+" ";
+}
+}
+
