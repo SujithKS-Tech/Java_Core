@@ -27,7 +27,7 @@ public class Demo1 {
 		ListIterator<Integer> backwardlItr = nums.listIterator(nums.size());	
 		
 		while(backwardlItr.hasPrevious()) {
-//			System.out.println(backwardlItr.previous());
+			//System.out.println(backwardlItr.previous());
 			int e = backwardlItr.previous();
 			if(e==40 || e==20) {
 				backwardlItr.remove();

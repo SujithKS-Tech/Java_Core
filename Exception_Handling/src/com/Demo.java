@@ -11,6 +11,7 @@ public class Demo {
 		try
 		{
 			System.out.println(a/b);
+		
 		}
 		catch(ArithmeticException e)
 		{
